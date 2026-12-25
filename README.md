@@ -1,0 +1,11 @@
+# Homebrew tap for DynamicMac
+
+```sh
+brew install --cask sh-arman/dynamicmac/dynamicmac
+```
+
+DynamicMac is not notarized by Apple. The first time, macOS stops it: press Done, then **Open Anyway** in System Settings, Privacy & Security.
+
+Update with `brew upgrade --cask dynamicmac`. Remove with `brew uninstall --cask dynamicmac`. Adding `--zap` also moves your DynamicMac data to the Trash.
+
+[About DynamicMac](https://github.com/sh-arman/DynamicMac)
