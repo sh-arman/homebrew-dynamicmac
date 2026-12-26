@@ -17,7 +17,7 @@ cask "dynamicmac" do
 
   caveats <<~EOS
     DynamicMac is free and not notarized by Apple, so macOS stops it the first time.
-    Open it once and press Done. Then press Open Anyway in System Settings,
-    Privacy & Security.
+    Open it once and press Done, not the blue Move to Trash, which removes it.
+    Then press Open Anyway in System Settings, Privacy & Security.
   EOS
 end
