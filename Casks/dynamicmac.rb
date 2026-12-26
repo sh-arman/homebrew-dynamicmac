@@ -1,6 +1,6 @@
 cask "dynamicmac" do
-  version "1.1.2"
-  sha256 "858b06cb10dbcafc130f992010ff1cf8eb4bb586329956a79d0545a4448b37c1"
+  version "1.2.0"
+  sha256 "72f0222b717b1802e2ae074f6c0c85042cb5beea908d45b38138a8dc02afca7c"
 
   url "https://github.com/sh-arman/DynamicMac/releases/download/v#{version}/DynamicMac.dmg"
   name "DynamicMac"
