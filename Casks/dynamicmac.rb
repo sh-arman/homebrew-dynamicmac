@@ -1,8 +1,8 @@
 cask "dynamicmac" do
-  version "1.1.1"
-  sha256 "b12ea689880f8062ed05a77005d3d58f3db9e1d035b8ecd559e361f2994ce7d1"
+  version "1.1.2"
+  sha256 "858b06cb10dbcafc130f992010ff1cf8eb4bb586329956a79d0545a4448b37c1"
 
-  url "https://github.com/sh-arman/DynamicMac/releases/download/v#{version}/DynamicMac-#{version}.dmg"
+  url "https://github.com/sh-arman/DynamicMac/releases/download/v#{version}/DynamicMac.dmg"
   name "DynamicMac"
   desc "Dynamic Island with clipboard history, file tray, calendar, mail and notes"
   homepage "https://github.com/sh-arman/DynamicMac"
