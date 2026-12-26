@@ -13,7 +13,15 @@ cask "dynamicmac" do
 
   uninstall quit: "io.github.sh-arman.DynamicMac"
 
-  zap trash: "~/Library/Containers/io.github.sh-arman.DynamicMac"
+  zap script: {
+        executable:   "/bin/sh",
+        args:         [
+          "-c",
+          "while /usr/bin/security delete-generic-password -s 'DynamicMac Accounts'; do :; done >/dev/null 2>&1",
+        ],
+        must_succeed: false,
+      },
+      trash:  "~/Library/Containers/io.github.sh-arman.DynamicMac"
 
   caveats <<~EOS
     DynamicMac is free and not notarized by Apple, so macOS stops it the first time.
